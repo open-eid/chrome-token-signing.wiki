@@ -1,9 +1,7 @@
 # NativeMessagingAPI
-For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface.
+For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface. Are all JSON.
 
-## Messages
-Are all JSON. MUST contain a `nonce` and `origin`.
-
+## v0.0.0 messages
 ### VERSION
 - Request: `{type: "VERSION"}`
 - Response: `{version: "x.x.x"}`
@@ -19,7 +17,12 @@ Are all JSON. MUST contain a `nonce` and `origin`.
 ### Reject response
 - `{message: "Signing was cancelled", returnCode: 1}`
 
-## v0.2.0
+## v0.1.0
+- MUST contain `apiversion` (this specification)
+- MUST contain `nonce` (echoed in response)
+- MUST contain `origin`
+
+## v0.2.0?
 - Backend selection (for PKCS#11 on Windows)
 - GUI strings
 
