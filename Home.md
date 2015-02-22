@@ -9,11 +9,11 @@ Are all JSON. MUST contain a `nonce` and `origin`.
 - Response: `{version: "x.x.x"}`
 
 ### CERTIFICATE
-- Request: `{source: "FROM_PAGE", type: "CERT", lang: "eng", protocol: "https:"}`
+- Request: `{type: "CERT", lang: "eng", protocol: "https:"}`
 - Response:
 
 ### SIGN
-- Request: `{source: "FROM_PAGE", type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
+- Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
 - Response:
 
 ### Reject response
@@ -22,6 +22,7 @@ Are all JSON. MUST contain a `nonce` and `origin`.
 ## v0.2.0
 - Backend selection (for PKCS#11 on Windows)
 - GUI strings
+
 ----
 
 ## Requirements
