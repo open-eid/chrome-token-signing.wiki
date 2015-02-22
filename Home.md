@@ -2,7 +2,8 @@
 For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface.
 
 ## Messages
-Are all JSON. MUST contain a `session` identifier
+Are all JSON. MUST contain a `nonce` and `origin`.
+
 ### VERSION
 - Request: `{type: "VERSION"}`
 - Response: `{version: "x.x.x"}`
@@ -15,7 +16,12 @@ Are all JSON. MUST contain a `session` identifier
 - Request: `{source: "FROM_PAGE", type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
 - Response:
 
+### Reject response
+- `{message: "Signing was cancelled", returnCode: 1}`
 
+## v0.2.0
+- Backend selection (for PKCS#11 on Windows)
+- GUI strings
 ----
 
 ## Requirements
