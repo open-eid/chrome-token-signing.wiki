@@ -17,12 +17,12 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 ### Reject response
 - `{message: "Signing was cancelled", returnCode: 1}`
 
-## v0.1.0
+## v0.1.0 messages
 - MUST contain `apiversion` (this specification)
 - MUST contain `nonce` (echoed in response)
 - MUST contain `origin`
 
-## v0.2.0?
+## v0.2.0 messages
 - Backend selection (for PKCS#11 on Windows)
 - GUI strings
 
