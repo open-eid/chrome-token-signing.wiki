@@ -12,7 +12,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 
 ### SIGN
 - Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
-- Response:
+- Response: ` {"signature":"00...XX"}`
 
 ### Reject response
 - `{message: "Signing was cancelled", returnCode: 1}`
