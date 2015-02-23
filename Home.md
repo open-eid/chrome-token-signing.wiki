@@ -22,6 +22,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - MUST contain `api` version (this specification, echoed in response)
 - MUST contain `nonce` (echoed in response)
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
+- MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
 
 ## v0.2.0 messages
 - Backend selection (for PKCS#11 on Windows)
