@@ -1,4 +1,3 @@
-# NativeMessagingAPI
 For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface. Are all JSON.
 
 ## v0.0.0 messages
