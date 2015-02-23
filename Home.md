@@ -18,7 +18,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - `{message: "Signing was cancelled", returnCode: 1}`
 
 ## v0.1.0 messages
-- MUST NOT contain compatibility-glue (`cert` duplicated as `certificateAsHex`) better solved with javascript
+- MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
 - MUST contain `api` version (this specification, echoed in response)
 - MUST contain `nonce` (echoed in response)
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
