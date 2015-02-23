@@ -36,12 +36,24 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 	- CNG/minidriver in Win 
 	- CAPI support (Windows)?
 	- opensc-pkcs11 in Linux
-- Compatibility with tokensigning.js
-- Co-existence with NPAPI plugin: in case of tokensigning.js, the NM extension must be loaded. In case of old synchronous idCard.js, NPAPI plug-in must be loaded in browser.  -> define new MIME type?
-- Support for iframes
+- Supported tokens:
+	- Estonian, Finnish ID-cards
+	- Latvian, Lithuanian ID-cards
+	- Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
+- Compatibility with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki)
+- Co-existence with NPAPI plugin: in case of hwcrypto.js, the NM extension must be loaded. In case of old synchronous idCard.js, NPAPI plug-in must be loaded in browser.  -> define new MIME type?
 - 32bit, 64bit support
 - HTTPS access for sensitive data
 - logging. PIN must not be logged.
-- exception handling (TBS) - error messages etc
 - minimize dependencies from other external components (e.g. tokensigning.js, old idCard.js, anything else?)
 - coverity analysis to detect memory leaks etc. 
+- Support for iframes
+
+### TBS
+- exception handling - error messages, translations etc
+- Distribution - analyze Chrome store possibilities
+- Support for Aladdin eToken? 
+- Show only the certificates in cert selection dialog that belong to the token that is inserted?
+- Special edition for enterprise users without https check?
+- Show only certificates in cert selection dialog that are valid (according to user's computer time)?
+- Possibility to enable NPAPI with extension?
