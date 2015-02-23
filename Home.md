@@ -31,29 +31,34 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 ----
 
 ## Requirements
-- Drivers:
-	- esteid-pkcs11 in Mac
-	- CNG/minidriver in Win 
-	- CAPI support (Windows)?
-	- opensc-pkcs11 in Linux
-- Supported tokens:
-	- Estonian, Finnish ID-cards
-	- Latvian, Lithuanian ID-cards
-	- Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
-- Compatibility with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki)
-- Co-existence with NPAPI plugin: in case of hwcrypto.js, the NM extension must be loaded. In case of old synchronous idCard.js, NPAPI plug-in must be loaded in browser.  -> define new MIME type?
+- GUI:
+  - Linux/GTK+
+  - Windows/XXX
+  - OSX/XXX
+- Backends:
+  - PKCS#11 (OSX, Linux, Windows)
+  - CNG/minidriver (Windows)
+  - CAPI support (Windows)?
+- Tested tokens:
+  - Estonian, Finnish ID-cards
+  - Latvian, Lithuanian ID-cards
+  - Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
+  - Support for Aladdin eToken (PKCS#11/CNG?)? - YES
 - 32bit, 64bit support
 - HTTPS access for sensitive data
 - logging. PIN must not be logged.
-- minimize dependencies from other external components (e.g. tokensigning.js, old idCard.js, anything else?)
 - coverity analysis to detect memory leaks etc. 
 - Support for iframes
 
+
 #### TBS
 - Exception handling - error messages, translations etc
-- Distribution - analyze Chrome store possibilities
-- Support for Aladdin eToken? 
 - Show only the certificates in cert selection dialog that belong to the token that is inserted?
-- Special edition for enterprise users without https check?
 - Show only certificates in cert selection dialog that are valid (according to user's computer time)?
-- Possibility to enable NPAPI with extension?
+
+## N/A
+- Compatibility with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) (Not a directional dependency, interface must be separated)
+- Special edition for enterprise users without https check (option)
+- Possibility to enable NPAPI with extension? (no)
+- Distribution: Chrome store
+- minimize dependencies from other external components (e.g. tokensigning.js, old idCard.js, anything else?) (standard design constraint)
