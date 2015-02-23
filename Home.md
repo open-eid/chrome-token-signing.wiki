@@ -49,7 +49,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - coverity analysis to detect memory leaks etc. 
 - Support for iframes
 
-### TBS
+#### TBS
 - exception handling - error messages, translations etc
 - Distribution - analyze Chrome store possibilities
 - Support for Aladdin eToken? 
