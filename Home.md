@@ -19,7 +19,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 
 ## v0.1.0 messages
 - MUST NOT contain compatibility-glue (`cert` duplicated as `certificateAsHex`) better solved with javascript
-- MUST contain `api` version (this specification)
+- MUST contain `api` version (this specification, echoed in response)
 - MUST contain `nonce` (echoed in response)
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
 
