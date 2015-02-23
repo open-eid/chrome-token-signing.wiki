@@ -7,14 +7,14 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 
 ### CERTIFICATE
 - Request: `{type: "CERT", lang: "eng", protocol: "https:"}`
-- Response: `{"CN":"PALJAK,MARTIN,38207162722","cert":"30..XX","certificateAsHex":"30..A0","id":"DD5ABFFE37FD6A7478DAEB20632F8E62","issuerCN":"ESTEID-SK 2011","keyUsage":"Non-Repudiation","type":"ESTEID","validFrom":"09.05.2013","validTo":"23.11.2017"}`
+- Response success: `{"CN":"PALJAK,MARTIN,38207162722","cert":"30..XX","certificateAsHex":"30..A0","id":"DD5ABFFE37FD6A7478DAEB20632F8E62","issuerCN":"ESTEID-SK 2011","keyUsage":"Non-Repudiation","type":"ESTEID","validFrom":"09.05.2013","validTo":"23.11.2017"}`
+- Response cancel: `{message: "Cancelled", returnCode: 1}`
 
 ### SIGN
 - Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
-- Response: ` {"signature":"00...XX"}`
-
-### Reject response
-- `{message: "Signing was cancelled", returnCode: 1}`
+- Response success: `{signature: "00...XX"}`
+- Response wrong cert ID: `{returnCode: 2, message: "Cert not found"}`
+- Response cancel: `{message: "Signing was cancelled", returnCode: 1}`
 
 ## v0.1.0 messages
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
