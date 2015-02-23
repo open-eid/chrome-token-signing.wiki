@@ -8,7 +8,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 
 ### CERTIFICATE
 - Request: `{type: "CERT", lang: "eng", protocol: "https:"}`
-- Response:
+- Response: `{"CN":"PALJAK,MARTIN,38207162722","cert":"30..XX","certificateAsHex":"30..A0","id":"DD5ABFFE37FD6A7478DAEB20632F8E62","issuerCN":"ESTEID-SK 2011","keyUsage":"Non-Repudiation","type":"ESTEID","validFrom":"09.05.2013","validTo":"23.11.2017"}`
 
 ### SIGN
 - Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
@@ -43,4 +43,3 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - exception handling (TBS) - error messages etc
 - minimize dependencies from other external components (e.g. tokensigning.js, old idCard.js, anything else?)
 - coverity analysis to detect memory leaks etc. 
-
