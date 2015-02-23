@@ -50,7 +50,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - Support for iframes
 
 #### TBS
-- exception handling - error messages, translations etc
+- Exception handling - error messages, translations etc
 - Distribution - analyze Chrome store possibilities
 - Support for Aladdin eToken? 
 - Show only the certificates in cert selection dialog that belong to the token that is inserted?
