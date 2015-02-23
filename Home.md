@@ -18,6 +18,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - `{message: "Signing was cancelled", returnCode: 1}`
 
 ## v0.1.0 messages
+- MUST NOT contain compatibility-glue (`cert` duplicated as `certificateAsHex`) unless absolutely necessary
 - MUST contain `apiversion` (this specification)
 - MUST contain `nonce` (echoed in response)
 - MUST contain `origin`
