@@ -1,36 +1,8 @@
-# NativeMessagingAPI
-For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface. Are all JSON.
+# Chrome Native Messaging Extension
+## Extension
+ - see [[NativeMessagingAPI]] for extension<->host communication protocol
 
-## v0.0.0 messages
-### VERSION
-- Request: `{type: "VERSION"}`
-- Response: `{version: "x.x.x"}`
-
-### CERTIFICATE
-- Request: `{type: "CERT", lang: "eng", protocol: "https:"}`
-- Response: `{"CN":"PALJAK,MARTIN,38207162722","cert":"30..XX","certificateAsHex":"30..A0","id":"DD5ABFFE37FD6A7478DAEB20632F8E62","issuerCN":"ESTEID-SK 2011","keyUsage":"Non-Repudiation","type":"ESTEID","validFrom":"09.05.2013","validTo":"23.11.2017"}`
-
-### SIGN
-- Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
-- Response: ` {"signature":"00...XX"}`
-
-### Reject response
-- `{message: "Signing was cancelled", returnCode: 1}`
-
-## v0.1.0 messages
-- MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
-- MUST contain `api` version (this specification, echoed in response)
-- MUST contain `nonce` (echoed in response)
-- MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
-- MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
-
-## v0.2.0 messages
-- Backend selection (for PKCS#11 on Windows)
-- GUI strings
-
-----
-
-## Requirements
+## Requirements for native components
 - GUI:
   - Linux/GTK+
   - Windows/XXX
