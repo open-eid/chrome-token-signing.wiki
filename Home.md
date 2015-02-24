@@ -26,6 +26,7 @@
   - Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
   - Aladdin eToken (PKCS#11/CNG?)?
 - 32bit, 64bit support
+- pinpad support
 - HTTPS access enforced for sensitive data
 - logging. PIN must not be logged.
 - coverity analysis to detect memory leaks etc. 
