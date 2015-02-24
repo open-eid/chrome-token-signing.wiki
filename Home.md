@@ -29,8 +29,13 @@
 - pinpad support
 - HTTPS access enforced for sensitive data
 - logging. PIN must not be logged.
-- coverity analysis to detect memory leaks etc. 
 - Support for iframes
+- Technical:
+  - native component(s) buildable separately of extension
+  - coverity analysis enabled
+  - self-contained build
+  - packaging separate from building (signing of extension)
+
 
 
 #### TBS
