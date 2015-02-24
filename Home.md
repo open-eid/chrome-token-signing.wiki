@@ -4,6 +4,9 @@
  - MUST have user consent before sending any personal information to 3rd party sites
  - SHOULD be able to adjust the behaviour of the backend via options page 
 
+## Overview 
+![Overview](http://i.imgur.com/V1IwP64.png)
+
 ## Requirements for native components
 - GUI:
   - Linux/GTK+
