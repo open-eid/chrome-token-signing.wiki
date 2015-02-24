@@ -11,8 +11,8 @@
   - OSX/XXX
 - Backends:
   - PKCS#11 (OSX, Linux, Windows)
-  - CNG/minidriver (Windows)
-  - CAPI support (Windows)?
+  - CNG (Windows) - Possible to use SHA224, only minidrivers
+  - CAPI (Windows) - Most foreign drivers are CAPI modules and can also use minidrivers
 - Tested tokens:
   - Estonian, Finnish ID-cards
   - Latvian, Lithuanian ID-cards
