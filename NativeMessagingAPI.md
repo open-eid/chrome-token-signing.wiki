@@ -1,6 +1,7 @@
 For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) interface. Internal to chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface. Are all JSON.
 
 ## v0.0.0 messages
+As currently implemented by released version of `chrome-token-signing`
 ### VERSION
 - Request: `{type: "VERSION"}`
 - Response: `{version: "x.x.x"}`
@@ -17,6 +18,7 @@ For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#nat
 - Response cancel: `{message: "Signing was cancelled", returnCode: 1}`
 
 ## v0.1.0 messages
+- as shall be released in next version of `chrome-token-signing`
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
 - MUST contain `api` version (this specification, echoed in response)
 - MUST contain `nonce` (echoed in response)
