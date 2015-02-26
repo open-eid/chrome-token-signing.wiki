@@ -29,10 +29,9 @@ Example
 
 ### CERTIFICATE
 - Request: `{type: "CERT", lang: "en", origin: "https://example.com/sign.html", nonce: "XX..YY"}`
-- Response success: `{"cert":"30..XX"}`
-
+- Response success: `{"cert":"30..XX", returnCode: 0}`
 - Response cancel: `{message: "Cancelled", returnCode: 1}`
 
 ## v0.2.0 messages
-- Backend selection (for PKCS#11 on Windows)
+- Backend selection (for PKCS#11 vs CAPI on Windows)
 - GUI strings
