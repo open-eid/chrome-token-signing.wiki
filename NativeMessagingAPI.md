@@ -32,6 +32,9 @@ Example
 - Response success: `{"cert":"30..XX", returnCode: 0}`
 - Response cancel: `{message: "Cancelled", returnCode: 1}`
 
+### Error handling
+See also: <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
+
 ## v0.2.0 messages
 - Backend selection (for PKCS#11 vs CAPI on Windows)
 - GUI strings
