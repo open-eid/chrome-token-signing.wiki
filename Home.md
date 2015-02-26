@@ -6,7 +6,7 @@
 
 ## Overview 
 ![Overview](http://i.imgur.com/V1IwP64.png)
-- A website is *supposed to* (but not forced to) use the interface provided by the extension via `hwcrypto.js`. 
+- A website is *supposed to* (but not forced to) use the interface provided by the extension via [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki). 
 - web-accessible interface of the extension is specified independently of native messaging interface
 - native messaging interface is specified independently
 - GUI and token interface is platform-dependant
