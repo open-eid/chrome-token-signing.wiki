@@ -39,7 +39,6 @@
 
 
 #### TBS
-- Exception handling - error messages, translations etc
 - Show only the certificates in cert selection dialog that belong to the token that is inserted? - YES
 - Show only certificates in cert selection dialog that are valid (according to user's computer time)? - YES
 
