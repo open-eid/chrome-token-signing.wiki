@@ -14,12 +14,12 @@
 ## Requirements for native components
 - GUI:
   - Linux/GTK+
-  - Windows/XXX
-  - OSX/XXX
+  - Windows/XXX (CryptUIDlgSelectCertificateW?)
+  - OSX/Cocoa
 - Backends:
   - PKCS#11 (OSX, Linux, Windows)
-  - CNG (Windows) - Possible to use SHA224, only minidrivers
-  - CAPI (Windows) - Most foreign drivers are CAPI modules and can also use minidrivers
+  - CNG (Windows) - Possible to use SHA224, only Minidriver's and CNG Key Storage Provider's
+  - CAPI (Windows) - Most foreign drivers are CAPI modules and can also use Minidriver's
 - Tested tokens:
   - Estonian, Finnish ID-cards
   - Latvian, Lithuanian ID-cards
