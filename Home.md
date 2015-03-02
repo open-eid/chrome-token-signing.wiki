@@ -5,7 +5,7 @@
  - SHOULD be able to adjust the behaviour of the backend via options page 
 
 ## Overview 
-![Overview](http://i.imgur.com/V1IwP64.png)
+![Overview](http://i.imgur.com/69rrxeN.png)
 - A website is *supposed to* (but not forced to) use the interface provided by the extension via [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki). 
 - web-accessible interface of the extension is specified independently of native messaging interface
 - native messaging interface is specified independently
