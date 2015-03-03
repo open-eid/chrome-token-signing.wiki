@@ -31,9 +31,7 @@ As currently implemented by released version of `chrome-token-signing`
 
 Maybe not in this version
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
-
-Definitely not in this version
-- SHOULD include localized GUI strings 
+- Backend selection (for PKCS#11 vs CAPI on Windows)
 
 Example
 
@@ -46,5 +44,5 @@ Example
 See also: <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
 
 ## v0.2.0 messages
-- Backend selection (for PKCS#11 vs CAPI on Windows)
-- GUI strings
+- SHOULD include localized GUI strings 
+- Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
