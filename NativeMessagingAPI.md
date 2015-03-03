@@ -27,7 +27,7 @@ As currently implemented by released version of `chrome-token-signing`
 - SHOULD contain `api` version (this specification, echoed in response)
 - MUST Show only the certificates in cert selection dialog that belong to the token that is inserted
 - MUST only certificates in cert selection dialog that are valid 
-
+Maybe not in this version
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
 
 Example
