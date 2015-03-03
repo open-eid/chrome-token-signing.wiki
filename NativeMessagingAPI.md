@@ -24,6 +24,7 @@ As currently implemented by released version of `chrome-token-signing`
 - MUST contain `nonce` (echoed in response)
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
+  - MUST support `et`, `en` and `ru`
 - SHOULD contain `api` version (this specification, echoed in response)
 - MUST Show only the certificates in cert selection dialog that belong to the token that is inserted
 - MUST only certificates in cert selection dialog that are valid 
