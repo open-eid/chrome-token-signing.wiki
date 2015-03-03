@@ -18,16 +18,14 @@ As currently implemented by released version of `chrome-token-signing`
 - Response cancel: `{message: "Signing was cancelled", returnCode: 1}`
 
 ## v0.1.0 messages
-- native component requirements:
-  - runs in loop / does not run in loop
-  - pkcs11 loading
-  - certificate selection is "binding"
 - as shall be released in next version of `chrome-token-signing`
-- MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
-- MUST contain `api` version (this specification, echoed in response)
+- MUST run in loop
+- MSUT maintain certificate selection binding 
 - MUST contain `nonce` (echoed in response)
-- MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
+- MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
+- SHOULD contain `api` version (this specification, echoed in response)
+- MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
 
 Example
 
