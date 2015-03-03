@@ -20,7 +20,8 @@ As currently implemented by released version of `chrome-token-signing`
 ## v0.1.0 messages
 - native component requirements:
   - runs in loop / does not run in loop
-
+  - pkcs11 loading
+  - certificate selection is "binding"
 
 - as shall be released in next version of `chrome-token-signing`
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
