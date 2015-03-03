@@ -17,7 +17,7 @@ As currently implemented by released version of `chrome-token-signing`
 - Response wrong cert ID: `{returnCode: 2, message: "Cert not found"}`
 - Response cancel: `{message: "Signing was cancelled", returnCode: 1}`
 
-## v0.1.0 messages
+## v0.1.0 messages and native component
 - as shall be released in next version of `chrome-token-signing`
 - MUST run in loop
 - MSUT maintain certificate selection binding 
@@ -25,6 +25,9 @@ As currently implemented by released version of `chrome-token-signing`
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc) 
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
 - SHOULD contain `api` version (this specification, echoed in response)
+- MUST Show only the certificates in cert selection dialog that belong to the token that is inserted
+- MUST only certificates in cert selection dialog that are valid 
+
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
 
 Example
