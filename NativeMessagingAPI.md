@@ -48,6 +48,8 @@ Maybe not in this version
 
 # GUI requirements
 - If there are no suitable certificates, a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
+- All responses are sent to the application after the GUI has been closed (no informative "fire and forget" messages)
+- Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
 
 Later:
 - If there is just a single suitable certificate, a "nice" window with information should be shown instead of the list.
