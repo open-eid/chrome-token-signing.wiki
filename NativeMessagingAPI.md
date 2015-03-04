@@ -44,8 +44,8 @@ Example
 
 ### Error handling
 - If the operation results in non-expected behavior, error is returned
-- Error codes (string mnemonics) are listed: <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
-- If `error` parameter is missing, the response must be as specified here. 
+- Error codes (string mnemonics) are listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
+- Every reponse MUST have a `result`. `"ok"` is returned with successful responses and an error string otherwise.
 
 ## v0.2.0 messages
 - SHOULD include localized GUI strings 
