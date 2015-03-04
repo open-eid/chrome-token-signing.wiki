@@ -2,8 +2,6 @@
 ## Extension
  - See [[NativeMessagingAPI]] for extension <-> host communication protocol
  - See [[Extension]] for extension development documentation
- - MUST have user consent before sending any personal information to 3rd party sites
- - SHOULD be able to adjust the behaviour of the backend via options page 
 
 ## Overview 
 ![Overview](http://i.imgur.com/69rrxeN.png)
@@ -28,6 +26,8 @@
   - Aladdin eToken (PKCS#11/CNG?)?
 - 32bit, 64bit support
 - pinpad support
+- MUST have user consent before sending any personal information to 3rd party sites
+- SHOULD be able to adjust the behaviour of the backend via options page 
 - HTTPS access enforced for sensitive data
 - logging. PIN must not be logged.
 - Support for iframes
