@@ -52,4 +52,4 @@ Maybe not in this version
 - Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
 
 Later:
-- If there is just a single suitable certificate, a "nice" window with information should be shown instead of the list.
+- If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
