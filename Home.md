@@ -1,6 +1,7 @@
 # Chrome Native Messaging Extension
 ## Extension
- - see [[NativeMessagingAPI]] for extension<->host communication protocol
+ - See [[NativeMessagingAPI]] for extension <-> host communication protocol
+ - See [[Extension]] for extension development documentation
  - MUST have user consent before sending any personal information to 3rd party sites
  - SHOULD be able to adjust the behaviour of the backend via options page 
 
