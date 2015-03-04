@@ -9,5 +9,5 @@
  - Exposing to websites
 
 ## Distribution
-- Native components set up [automatic extension installation](https://developer.chrome.com/extensions/external_extensions) from the Chrome Web Store
-- Distributed from [group account](https://support.google.com/chrome_webstore/answer/3052863)
+- Distributed via [Chrome Web Store](https://chrome.google.com/webstore/category/extensions) from [group account](https://support.google.com/chrome_webstore/answer/3052863)
+- Native component installers set up [automatic extension installation](https://developer.chrome.com/extensions/external_extensions) from the store by installing either a JSON file or by changing the registry and allow access only from this extension by installing the native messaging host manifest.
