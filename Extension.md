@@ -1,4 +1,5 @@
 - Available for Chrome 40+
+ - As specified in the [extension manifest](https://developer.chrome.com/extensions/manifest)
 - Core functionality:
  - [Native messaging](https://developer.chrome.com/extensions/nativeMessaging) to [[NativeMessagingAPI]]-compatible executables
    - Provided by the [non-persistent background page](https://developer.chrome.com/extensions/event_pages)
