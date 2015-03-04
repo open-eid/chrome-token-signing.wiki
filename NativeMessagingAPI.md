@@ -50,3 +50,10 @@ Example
 ## v0.2.0 messages
 - SHOULD include localized GUI strings 
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
+
+
+# GUI requirements
+- If there are no suitable certificates, a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
+
+Later:
+- If there is just a single suitable certificate, a "nice" window with information should be shown instead of the list.
