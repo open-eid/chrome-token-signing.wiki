@@ -29,6 +29,7 @@ As currently implemented by released version of `chrome-token-signing`
 - SHOULD contain `api` version (this specification, echoed in response)
 - MUST Show only the certificates in cert selection dialog that belong to the token that is inserted
 - MUST only certificates in cert selection dialog that are valid 
+- Response MAY include other fields, not specified here
 
 Maybe not in this version
 - MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
@@ -42,7 +43,9 @@ Example
 - Response cancel: `{message: "Cancelled", returnCode: 1}`
 
 ### Error handling
-See also: <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
+- If the operation results in non-expected behavior, error is returned
+- Error codes (string mnemonics) are listed: <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
+- If `error` parameter is missing, the response must be as specified here. 
 
 ## v0.2.0 messages
 - SHOULD include localized GUI strings 
