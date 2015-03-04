@@ -36,13 +36,6 @@ Maybe not in this version
 - MUST use `origin`in GUI and checked to start with https for `CERTIFICATE` and `SIGN`
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 
-Example
-
-### CERTIFICATE
-- Request: `{type: "CERT", lang: "en", origin: "https://example.com/sign.html", nonce: "XX..YY"}`
-- Response success: `{"cert":"30..XX", returnCode: 0}`
-- Response cancel: `{message: "Cancelled", returnCode: 1}`
-
 ### Error handling
 - If the operation results in non-expected behavior, error is returned
 - Error codes (string mnemonics) are listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
