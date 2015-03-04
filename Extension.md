@@ -1,3 +1,4 @@
+- Available for Chrome 40+
 - Core functionality: [native messaging](https://developer.chrome.com/extensions/nativeMessaging)
  - Provided by the [non-persistent background page](https://developer.chrome.com/extensions/event_pages)
 - Has a [content script](https://developer.chrome.com/extensions/content_scripts) for exposing support code to websites
