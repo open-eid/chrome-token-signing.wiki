@@ -21,8 +21,9 @@ As currently implemented by released version of `chrome-token-signing`
 (amending v0.0.0, as shall be released in next version of `chrome-token-signing`)
 - MUST run in loop
 - MUST answer to technically correct JSON request with technically correct JSON response
+- VERSION message MUST be always available without further checks
 - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
-- MUST contain `nonce` (value from request echoed in response)
+- Responses MUST contain `nonce` (value from request echoed in response)
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
 - MUST use `origin` for https checks (there is no `protocol` field in JSON request)
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
@@ -37,9 +38,10 @@ Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 
 ### Error handling
-- If the operation results in non-expected behavior, error is returned
-- Error codes (string mnemonics) are listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
-- Every reponse MUST have a `result`. `"ok"` is returned with successful responses and an error string otherwise.
+- Every reponse MUST have a `result`. `"ok"` is returned with successful responses and a relevant error code string otherwise.
+- Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
+- Additional informational message MAY be included with `"message"` field if result is not `"ok"`
+
 
 ## v0.2.0 messages
 - SHOULD include localized GUI strings 
