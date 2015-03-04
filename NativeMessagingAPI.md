@@ -20,6 +20,7 @@ As currently implemented by released version of `chrome-token-signing`
 ## v0.1.0 messages and native component
 (amending v0.0.0, as shall be released in next version of `chrome-token-signing`)
 - MUST run in loop
+- MUST answer to technically correct JSON with technically correct JSON
 - MUST maintain certificate selection binding 
 - MUST contain `nonce` (echoed in response)
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
@@ -27,13 +28,13 @@ As currently implemented by released version of `chrome-token-signing`
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
   - MUST support `et`, `en` and `ru`
 - SHOULD contain `api` version (this specification, echoed in response)
-- MUST Show only the certificates in cert selection dialog that belong to the token that is inserted
+- MUST show only the certificates in cert selection dialog that belong to the token that is inserted
 - MUST only certificates in cert selection dialog that are valid 
 - Response MAY include other fields, not specified here
 
 Maybe not in this version
-- MUST contain `origin` (used in GUI and checked to start with https for `CERTIFICATE` and `SIGN`)
-- Backend selection (for PKCS#11 vs CAPI on Windows)
+- MUST use `origin`in GUI and checked to start with https for `CERTIFICATE` and `SIGN`
+- MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 
 Example
 
