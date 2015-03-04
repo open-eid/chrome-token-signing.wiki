@@ -30,21 +30,11 @@
 - HTTPS access enforced for sensitive data
 - logging. PIN must not be logged.
 - Support for iframes
-- Technical:
+- Technical (maintainability):
   - native component(s) buildable separately of extension
-  - coverity analysis enabled
-  - self-contained build
   - packaging separate from building (signing of extension)
-
-
-
-#### TBS
-- Show only the certificates in cert selection dialog that belong to the token that is inserted? - YES
-- Show only certificates in cert selection dialog that are valid (according to user's computer time)? - YES
-
-## N/A
-- Compatibility with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) (Not a directional dependency, interface must be separated)
-- Special edition for enterprise users without https check (if anything an option to disable)
-- Possibility to enable NPAPI with extension? (no)
-- Distribution: Chrome store + manual download
-- minimize dependencies from other external components (e.g. tokensigning.js, old idCard.js, anything else?) (standard design constraint)
+- Technical (code quality)
+  - coverity
+  - compiler warnings
+  - formatting
+  - valgrind
