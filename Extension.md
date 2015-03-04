@@ -11,7 +11,7 @@ In progress:
 - Has a [page action](https://developer.chrome.com/extensions/pageAction) when website makes use of the functionality
  - To allow disabling access to smart cards permanently for a site
 - Has [options](https://developer.chrome.com/extensions/optionsV2) for advanced behaviour settings
- - Backend selection (PKCS#11/CAPI)
+ - Backend selection (PKCS#11, with module path or CAPI)
  - Exposing to websites
 
 ## Distribution
