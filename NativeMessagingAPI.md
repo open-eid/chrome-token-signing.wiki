@@ -25,7 +25,7 @@ As currently implemented by released version of `chrome-token-signing`
 - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
 - Responses MUST contain `nonce` (value from request echoed in response)
 - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
-- MUST use `origin` for https checks (there is no `protocol` field in JSON request)
+- MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
 - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
   - MUST support `et`, `en` and `ru`
 - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable
