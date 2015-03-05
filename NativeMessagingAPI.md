@@ -53,3 +53,6 @@ Maybe not in this version
 
 Later:
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
+
+# Development and testing
+- `host-test` folder contains a test-suite in python for validating the behaviour of the native component. Execute with `python stateless-test.py <path-to-native-executable>`
