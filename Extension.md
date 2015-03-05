@@ -16,7 +16,7 @@ In progress:
 
 ## Distribution
 - Distributed via [Chrome Web Store](https://chrome.google.com/webstore/category/extensions) from [group account](https://support.google.com/chrome_webstore/answer/3052863)
-- Native component installers set up [automatic extension installation](https://developer.chrome.com/extensions/external_extensions) from the store by installing either a JSON file or by changing the registry and allow access only from this extension by installing the native messaging host manifest.
+- Native component installers set up [automatic extension installation](https://developer.chrome.com/extensions/external_extensions) from the store by installing either a JSON file or by changing the registry and allow access only from this extension by installing the [native messaging host manifest](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-location).
 - Corporate settings might also consider force-installing the extension with policy. See <http://dev.chromium.org/administrators/policy-list-3#ExtensionInstallForcelist>
 
 ## Security considerations
