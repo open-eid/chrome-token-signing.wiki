@@ -35,6 +35,7 @@ As currently implemented by released version of `chrome-token-signing`
 
 Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
+- MUST support PKCS#11 on all platforms
 
 ### VERSION
 - Request
