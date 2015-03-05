@@ -36,6 +36,28 @@ As currently implemented by released version of `chrome-token-signing`
 Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 
+### VERSION
+- Request
+ - MUST have `type` == `"VERSION"`
+- Response
+ - MUST have `version` (string in x.y.z format)
+
+
+### CERT
+- Request
+ - MUST have `type` == `"CERT"`
+- Response
+ - MUST have `cert` (DER encoded certificate as hex string)
+
+## SIGN
+- Request
+ - MUST have `type` == `"CERT"`
+ - MUST have `cert` (DER encoded certificate as hex string)
+ - MUST have `hash` (plain SHA1/SHA-2 hash as hex string)
+- Response
+ - MUST have `signature` (resulting signature as hex string)
+
+
 ### Error handling
 - Every reponse MUST have a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
 - Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
