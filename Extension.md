@@ -23,4 +23,6 @@ In progress:
 - Generic [`postMessage()` security](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage#Security_concerns)
 
 ## Development
-- To load the extension into Chrome in developer mode as *unpacked extension* with the right extension id, uncomment the `"key"` line at the end of `extension/manifest.json` file and load the `extension` folder into Chrome.
+- To load the extension into Chrome in developer mode as *unpacked extension* with the right extension id, add the following line to `extension/manifest.json` file and load the `extension` folder into Chrome
+
+    `"key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyt8re1RtbobElTNUxQIO9RnOV2JTtzCSMNSfTPAIOONRcOi9WET9NcwoVtplQYjbFiBXHMtI/A0agm/GHY70o4d8HxCSJOm1zuPc+PQ2hS9oxzuPfAUqXGpZQLdm1Lub7NGlFALyfaUzqg193TojMGF7cBPWoMAj7mnDq5LiHEI3vanAQQ3gG8CHO1oXMlpJCj8CpxLozYOA+iFw+B1qRSiBLGPaPwyF27DGVkgH+Ue30faRgO2EstePFC6crSzGALFRmftNUR1N+6imtMJzx7EbTsMbiqd7hCN+EzRVkvE3hHGaSvcC0tRe3jOgbqQEp4bCpxIHg1QsGmtWDyKWaQIDAQAB"`
