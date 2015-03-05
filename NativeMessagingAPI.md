@@ -34,14 +34,12 @@ As currently implemented by released version of `chrome-token-signing`
 - Response MAY include other fields, not specified here
 
 Maybe not in this version
-- MUST use `origin`in GUI and checked to start with https for `CERTIFICATE` and `SIGN`
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 
 ### Error handling
-- Every reponse MUST have a `result`. `"ok"` is returned with successful responses and a relevant error code string otherwise.
+- Every reponse MUST have a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
 - Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
 - Additional informational message MAY be included with `"message"` field if result is not `"ok"`
-
 
 ## v0.2.0 messages
 - SHOULD include localized GUI strings 
