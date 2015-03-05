@@ -52,7 +52,7 @@ Maybe not in this version
 
 ## SIGN
 - Request
- - MUST have `type` == `"CERT"`
+ - MUST have `type` == `"SIGN"`
  - MUST have `cert` (DER encoded certificate as hex string)
  - MUST have `hash` (plain SHA1/SHA-2 hash as hex string)
 - Response
