@@ -36,6 +36,7 @@ As currently implemented by released version of `chrome-token-signing`
 Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 - MUST support PKCS#11 on all platforms
+ - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
 
 ### VERSION
 - Request
