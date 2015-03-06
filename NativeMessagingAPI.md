@@ -70,8 +70,9 @@ Maybe not in this version
 
 
 # GUI requirements
-- If there are no suitable certificates, a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
-- All responses are sent to the application after the GUI has been closed (no informative "fire and forget" messages)
+- If there are no suitable certificates (because there is no card or reader attached), a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
+- If there is an "inserted card" (definition depends on backend implementation), a GUI dialog with message "card/certificate is expired" should be shown and after clicking OK `"no_certificates"` should be returned
+- All responses are sent to the application after the GUI has been closed (no informative "fire and forget" messages, single serialized interaction)
 - Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
 
 Later:
