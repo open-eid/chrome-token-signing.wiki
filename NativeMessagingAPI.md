@@ -80,4 +80,12 @@ Later:
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
 
 # Development and testing
-- `host-test` folder contains a test-suite in python for validating the behaviour of the native component. Execute with `python stateless-test.py <path-to-native-executable>`
+Assumes the presence of Git and Python (Windows note: install both with "add executable to Path" option!)
+- Windows (use "Visual Studio Command Prompt")
+ - check out: `git checkout --recursive ...`
+ - build: `nmake`
+ - test: `nmake test`
+- Linux/OSX (use normal terminal)
+ - check out: `git checkout --recursive ...`
+ - build: `make`
+ - test: `make test`
