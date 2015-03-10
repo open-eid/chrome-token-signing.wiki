@@ -58,17 +58,14 @@ Maybe not in this version
 - Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
 - Additional informational message MAY be included with `"message"` field if result is not `"ok"`
 
-## v0.2.0 messages
-- 
 
-
-# GUI requirements/considerations
+## GUI requirements/considerations
 - If there are no suitable certificates (because there is no card or reader attached), a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
 - If there is an "inserted card" (definition depends on backend implementation) but all certificates have expired (notAfter is in past), a GUI dialog with message "card/certificate is expired" MAY be shown and after clicking OK `"no_certificates"` SHOULD be returned
 - All responses MUST be sent to the application after the GUI has been closed (no informative "fire and forget" messages, single serialized interaction)
 - Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
 
-# Development and testing
+## Development and testing
 Assumes the presence of Git and Python (Windows note: install both with "add executable to Path" option!)
 - Windows (use "Visual Studio Command Prompt")
  - check out: `git checkout --recursive ...`
@@ -79,7 +76,7 @@ Assumes the presence of Git and Python (Windows note: install both with "add exe
  - build: `make`
  - test: `make test`
 
-# Wishlist
+# Wishlist for v0.2.0
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
 - Requests SHOULD include localized GUI strings 
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
