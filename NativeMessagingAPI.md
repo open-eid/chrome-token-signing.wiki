@@ -29,10 +29,6 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
   - MAY include other fields, not specified here
 - The logic:
   - VERSION message MUST be always available without secure `origin` checks
-
-Maybe not in this version
-- MUST support backend selection (for PKCS#11 vs CAPI on Windows)
-- MUST support PKCS#11 on all platforms
   - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
 
 ### `VERSION` message
@@ -80,7 +76,10 @@ Assumes the presence of Git and Python (Windows note: install both with "add exe
  - build: `make`
  - test: `make test`
 
-# Wishlist for v0.2.0
+# Topics for v0.2.0
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
 - Requests SHOULD include localized GUI strings 
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
+- MUST support backend selection (for PKCS#11 vs CAPI on Windows)
+- MUST support PKCS#11 on all platforms
+
