@@ -76,7 +76,7 @@ Assumes the presence of Git and Python (Windows note: install both with "add exe
  - build: `make`
  - test: `make test`
 
-# Topics for v0.2.0
+# v0.2.0 TODO
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
 - Requests SHOULD include localized GUI strings 
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
