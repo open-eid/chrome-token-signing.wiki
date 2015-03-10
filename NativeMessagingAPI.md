@@ -1,22 +1,5 @@
 For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) JSON interface. This is internal for chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface.
 
-## v0.0.0 messages
-As currently implemented by released version of `chrome-token-signing`
-### VERSION
-- Request: `{type: "VERSION"}`
-- Response: `{version: "x.x.x"}`
-
-### CERTIFICATE
-- Request: `{type: "CERT", lang: "eng", protocol: "https:"}`
-- Response success: `{"CN":"PALJAK,MARTIN,38207162722","cert":"30..XX","certificateAsHex":"30..A0","id":"DD5ABFFE37FD6A7478DAEB20632F8E62","issuerCN":"ESTEID-SK 2011","keyUsage":"Non-Repudiation","type":"ESTEID","validFrom":"09.05.2013","validTo":"23.11.2017"}`
-- Response cancel: `{message: "Cancelled", returnCode: 1}`
-
-### SIGN
-- Request: `{type: "SIGN", lang: "eng", hash: "0102030405060708090a0b0c0d0e0f01020304", protocol: "https:"}`
-- Response success: `{signature: "00...XX"}`
-- Response wrong cert ID: `{returnCode: 2, message: "Cert not found"}`
-- Response cancel: `{message: "Signing was cancelled", returnCode: 1}`
-
 ## v0.1.0 messages and native component
 (amending v0.0.0, as shall be released in next version of `chrome-token-signing`)
 - The component:
@@ -49,19 +32,19 @@ Maybe not in this version
 - MUST support PKCS#11 on all platforms
   - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
 
-### VERSION
+### `VERSION` message
 - Request
  - MUST have `type` == `"VERSION"` (and `origin` and `nonce`)
 - Response
  - MUST have `version` (string in x.y.z format)
 
-### CERT
+### `CERT` message
 - Request
  - MUST have `type` == `"CERT"` (and `origin` and `nonce`)
 - Response
  - MUST have `cert` (DER encoded certificate as hex string)
 
-## SIGN
+## `SIGN` message
 - Request
  - MUST have `type` == `"SIGN"` (and `origin` and `nonce`)
  - MUST have `cert` (DER encoded certificate as hex string)
@@ -76,18 +59,14 @@ Maybe not in this version
 - Additional informational message MAY be included with `"message"` field if result is not `"ok"`
 
 ## v0.2.0 messages
-- SHOULD include localized GUI strings 
-- Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
+- 
 
 
-# GUI requirements
+# GUI requirements/considerations
 - If there are no suitable certificates (because there is no card or reader attached), a GUI window SHOULD NOT be opened and `"no_certificates"` status returned at once.
-- If there is an "inserted card" (definition depends on backend implementation) but all certificates have expired (notAfter is in past), a GUI dialog with message "card/certificate is expired" should be shown and after clicking OK `"no_certificates"` should be returned
-- All responses are sent to the application after the GUI has been closed (no informative "fire and forget" messages, single serialized interaction)
+- If there is an "inserted card" (definition depends on backend implementation) but all certificates have expired (notAfter is in past), a GUI dialog with message "card/certificate is expired" MAY be shown and after clicking OK `"no_certificates"` SHOULD be returned
+- All responses MUST be sent to the application after the GUI has been closed (no informative "fire and forget" messages, single serialized interaction)
 - Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
-
-Later:
-- If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
 
 # Development and testing
 Assumes the presence of Git and Python (Windows note: install both with "add executable to Path" option!)
@@ -99,3 +78,8 @@ Assumes the presence of Git and Python (Windows note: install both with "add exe
  - check out: `git checkout --recursive ...`
  - build: `make`
  - test: `make test`
+
+# Wishlist
+- If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
+- Requests SHOULD include localized GUI strings 
+- Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
