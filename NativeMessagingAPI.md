@@ -30,6 +30,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 - The logic:
   - VERSION message MUST be always available without secure `origin` checks
   - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
+  - Both PKCS#11 and GUI MUST be initialized on demand (`VERSION` command MUST succeed in headless mode and PKCS#11 module should not be listed before `CERT` command is received)
 
 ### `VERSION` message
 - Request
