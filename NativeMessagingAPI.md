@@ -1,7 +1,6 @@
 For [extension-host](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-protocol) JSON interface. This is internal for chrome-token-signing. See [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki) for web developer interface.
 
 ## v0.1.0 messages and native component
-(amending v0.0.0, as shall be released in next version of `chrome-token-signing`)
 - The component:
   - MUST run in loop, because
     - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
