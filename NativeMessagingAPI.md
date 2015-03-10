@@ -58,7 +58,7 @@ Maybe not in this version
 ### Error handling
 - Every response MUST have a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
 - Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
-- Additional informational message MAY be included with `"message"` field if result is not `"ok"`
+- Additional informational message SHOULD be included with `"message"` field if result is not `"ok"`
 
 
 ## GUI requirements/considerations
