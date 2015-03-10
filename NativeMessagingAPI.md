@@ -19,41 +19,50 @@ As currently implemented by released version of `chrome-token-signing`
 
 ## v0.1.0 messages and native component
 (amending v0.0.0, as shall be released in next version of `chrome-token-signing`)
-- MUST run in loop
-- MUST answer to technically correct JSON request with technically correct JSON response
-- VERSION message MUST be always available without further checks
-- MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
-- Responses MUST contain `nonce` (value from request echoed in response)
-- MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
-- MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
-- MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
-  - MUST support `et`, `en` and `ru`
-- MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable
-- MUST only certificates in cert selection dialog that are valid 
-- SHOULD contain `api` version (this specification, echoed in response)
-- Response MAY include other fields, not specified here
+- The component:
+  - MUST run in loop, because
+    - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
+    - MUST check for same `origin` in all messages after first technically valid request containing `origin`
+- The request:
+  - MUST contain `type`
+  - MUST contain `nonce`
+  - MUST contain `origin`
+  - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
+    - MUST support `et`, `en` and `ru`
+  - MAY include other fields, not specified here
+- The response:
+  - MUST answer to technically correct JSON request with technically correct JSON response (See: error handling)
+  - MUST contain `nonce` (value from request echoed in response)
+  - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
+  - SHOULD contain `api` version (this specification, echoed in response)
+  - MAY include other fields, not specified here
+- The logic:
+  - VERSION message MUST be always available without `origin` checks
+  - MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
+  - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable
+  - MUST only show certificates in cert selection dialog that are valid 
 
 Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 - MUST support PKCS#11 on all platforms
- - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
+  - Missing PKCS#11 module or failure to load specified one MUST result in `"no_implementation"` error for operations that require PKCS#11 (`SIGN` and `CERT`)
 
 ### VERSION
 - Request
- - MUST have `type` == `"VERSION"`
+ - MUST have `type` == `"VERSION"` (and `origin` and `nonce`)
 - Response
  - MUST have `version` (string in x.y.z format)
 
 
 ### CERT
 - Request
- - MUST have `type` == `"CERT"`
+ - MUST have `type` == `"CERT"` (and `origin` and `nonce`)
 - Response
  - MUST have `cert` (DER encoded certificate as hex string)
 
 ## SIGN
 - Request
- - MUST have `type` == `"SIGN"`
+ - MUST have `type` == `"SIGN"` (and `origin` and `nonce`)
  - MUST have `cert` (DER encoded certificate as hex string)
  - MUST have `hash` (plain SHA1/SHA-2 hash as hex string)
 - Response
@@ -61,7 +70,7 @@ Maybe not in this version
 
 
 ### Error handling
-- Every reponse MUST have a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
+- Every response MUST have a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
 - Error codes (string mnemonics) MUST be chosen from the ones listed at <https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js#error-handling>
 - Additional informational message MAY be included with `"message"` field if result is not `"ok"`
 
