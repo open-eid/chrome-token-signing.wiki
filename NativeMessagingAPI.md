@@ -23,6 +23,10 @@ As currently implemented by released version of `chrome-token-signing`
   - MUST run in loop, because
     - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
     - MUST check for same `origin` in all messages after first technically valid request containing `origin`
+  - MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
+    - at least `https:` and `file:`
+  - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable (private key exists)
+  - MUST only show certificates in cert selection dialog that are valid (not expired)
 - The request:
   - MUST contain `type`
   - MUST contain `nonce`
@@ -31,16 +35,14 @@ As currently implemented by released version of `chrome-token-signing`
     - MUST support `et`, `en` and `ru`
   - MAY include other fields, not specified here
 - The response:
-  - MUST answer to technically correct JSON request with technically correct JSON response (See: error handling)
-  - MUST contain `nonce` (value from request echoed in response)
+  - MUST answer to technically correct JSON request with technically correct JSON response
+  - MUST have a `result` field (See: error handling)
+  - MUST contain `nonce` (value from request echoed in response) if request contains it
   - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
   - SHOULD contain `api` version (this specification, echoed in response)
   - MAY include other fields, not specified here
 - The logic:
-  - VERSION message MUST be always available without `origin` checks
-  - MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
-  - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable
-  - MUST only show certificates in cert selection dialog that are valid 
+  - VERSION message MUST be always available without secure `origin` checks
 
 Maybe not in this version
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
@@ -52,7 +54,6 @@ Maybe not in this version
  - MUST have `type` == `"VERSION"` (and `origin` and `nonce`)
 - Response
  - MUST have `version` (string in x.y.z format)
-
 
 ### CERT
 - Request
