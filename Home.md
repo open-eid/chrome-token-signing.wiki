@@ -1,4 +1,6 @@
-# Chrome Native Messaging Extension
+# Signing with eID and Chrome
+This extension gives authorized websites access to your eID smart card so that you could sign documents on the web.
+
 ## Extension
  - See [[NativeMessagingAPI]] for extension <-> host communication protocol
  - See [[Extension]] for extension development documentation
