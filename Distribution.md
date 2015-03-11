@@ -1,5 +1,5 @@
 # Installer files
-The installation of the native component needs to place three entities:
+The installation of the native component needs to place three components:
 - Native host executable itself
 - Manifest file that specifies which extensions can talk to the executable
 - "Installation hint" that will initiate the extension installation from the web store
