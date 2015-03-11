@@ -12,13 +12,13 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
   - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable (private key exists)
   - MUST only show certificates in cert selection dialog that are valid (not expired)
   - MUST reject technically incorrect requests with technically correct JSON response indicating `result: 'invalid_argument'` together with API version and MUST quit the process. 
-  - MUST support messages up to 8192 bytes and SHOULD reject messages above this size
+  - MUST support messages up to 8192 bytes and SHOULD reject messages above this size *on technical level*
+  - MUST support GUI languages as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code and MUST support at least `et`, `en` and `ru`
+  - MUST default to `en` if language not set or not recognized
 - The request:
   - MUST contain `type`
   - MUST contain `nonce`
   - MUST contain `origin`
-  - MUST contain GUI language `lang` as [ISO 639-1](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) code
-    - MUST support `et`, `en` and `ru`
   - MAY include other fields, not specified here
 - The response:
   - MUST answer to technically correct JSON request with technically correct JSON response
@@ -40,6 +40,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 ### `CERT` message
 - Request
  - MUST have `type` == `"CERT"` (and `origin` and `nonce`)
+ - MUST have `lang`
 - Response
  - MUST have `cert` (DER encoded certificate as hex string)
 
@@ -48,6 +49,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
  - MUST have `type` == `"SIGN"` (and `origin` and `nonce`)
  - MUST have `cert` (DER encoded certificate as hex string)
  - MUST have `hash` (plain SHA1/SHA-2 hash as hex string)
+ - MUST have `lang`
 - Response
  - MUST have `signature` (resulting signature as hex string)
 
@@ -82,4 +84,3 @@ Assumes the presence of Git and Python (Windows note: install both with "add exe
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
 - MUST support backend selection (for PKCS#11 vs CAPI on Windows)
 - MUST support PKCS#11 on all platforms
-
