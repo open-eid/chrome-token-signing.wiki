@@ -21,4 +21,7 @@ Important constants:
 - Installation hint: `/Library/Application Support/Google/Chrome/External Extensions/ckjefchnfjhjfedoccjbhjpbncimppeg.json`
 
 ### Windows
-TBD
+- Executable: `C:\Program Files (x86)\Chrome Token Signing\host-windows.exe`
+- Manifest hint: `HKLM\SOFTWARE\Google\Chrome\NativeMessagingHosts`
+- Manifest location: `C:\Program Files (x86)\Chrome Token Signing`
+- Installation hint: `SOFTWARE\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
