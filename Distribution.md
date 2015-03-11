@@ -22,6 +22,8 @@ Important constants:
 
 ### Windows
 - Executable: `C:\Program Files (x86)\Chrome Token Signing\host-windows.exe`
-- Manifest hint: `HKLM\SOFTWARE\[Wow6432Node\]Google\Chrome\NativeMessagingHosts`
+- Manifest hint: `HKLM\SOFTWARE\Google\Chrome\NativeMessagingHosts`
+`HKLM\SOFTWARE\Wow6432Node\Google\Chrome\NativeMessagingHosts`
 - Manifest location: `C:\Program Files (x86)\Chrome Token Signing`
-- Installation hint: `SOFTWARE\[Wow6432Node\]Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
+- Installation hint: `SOFTWARE\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
+`SOFTWARE\Wow6432Node\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
