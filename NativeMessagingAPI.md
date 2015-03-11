@@ -11,7 +11,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
     - at least `https:` and `file:`
   - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable (private key exists)
   - MUST only show certificates in cert selection dialog that are valid (not expired)
-  - SHOULD reject technically incorrect requests with technically correct JSON response indicating `result: 'invalid_argument'` and MUST quit the process
+  - MUST reject technically incorrect requests with technically correct JSON response indicating `result: 'invalid_argument'` together with API version and MUST quit the process. 
   - MUST support messages up to 8192 bytes and SHOULD reject messages above this size
 - The request:
   - MUST contain `type`
