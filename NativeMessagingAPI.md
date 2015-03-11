@@ -24,7 +24,6 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
   - MUST answer to technically correct JSON request with technically correct JSON response
   - MUST have a `result` field (See: error handling)
   - MUST contain `nonce` (value from request echoed in response) if request contains it
-  - MUST NOT contain compatibility-glue better solved with [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js) (`cert` duplicated as `certificateAsHex` etc)
   - SHOULD contain `api` version (this specification, echoed in response)
   - MAY include other fields, not specified here
 - The logic:
