@@ -6,7 +6,7 @@
 - Windows:
  - bug/ux PIN dialoog jääb ette kui PIN on lukustunud (Edasi võib piiramatult PIN-i sisestada, kuigi PIN juba blokeerunud). Ainus viis seda eest ära saada on cancel.
  - bug/ux kui sisestatud vale pin on vähem kui 5 märki siis näitab et katseid on 3 jäänud (ka pärast kaardi blokeerumist)
- - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel
+ - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel - teadaolevalt ei saa seda osa mõjutada, vana ticket IB-2069
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
  - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
 - OSX:
