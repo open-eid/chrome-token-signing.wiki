@@ -4,8 +4,9 @@
  - ux: PINpadi puhul ei kuvata dialooge (ei sisestamise juhendamiseks ega vale PIN-i puhul, kohe küsitakse uuesti pin-i)
  - ux: samas aknas teistkordselt sign() vajutades kuvatakse sertifikaadi valiku dialoog brauseri akna taga (pole aktiivne).
 - Windows:
- - bug: kui pin läheb lukku, tagastatakse "technical error"
- - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette (ja peale sisestust ja "card blocked" teadet tagastatakse technical error)
+ - bug/ux PIN dialoog jääb ette kui PIN on lukustunud (Edasi võib piiramatult PIN-i sisestada, kuigi PIN juba blokeerunud). Ainus viis seda eest ära saada on cancel.
+ - bug/ux kui sisestatud vale pin on vähem kui 5 märki siis näitab et katseid on 3 jäänud (ka pärast kaardi blokeerumist)
+ - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error"
  - wishlist: PIN dialoogi akna ikoon ?
 - OSX:
