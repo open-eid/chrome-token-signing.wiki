@@ -1,5 +1,5 @@
 - Linux:
- - loogikaviga: serdi dialoogil ei tööta ristike, ex ega cancel nupp (result: ok)
+ - loogikaviga: serdi dialoogil ei tööta ristike, esc ega cancel nupp (result: ok)
  - gui: dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
  - ux: PINpadi puhul ei kuvata dialooge (ei sisestamise juhendamiseks ega vale PIN-i puhul, kohe küsitakse uuesti pin-i)
  - ux: samas aknas teistkordselt sign() vajutades kuvatakse sertifikaadi valiku dialoog brauseri akna taga (pole aktiivne).
