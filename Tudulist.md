@@ -4,6 +4,7 @@
  - ux: PINpadi puhul ei kuvata dialooge (ei sisestamise juhendamiseks ega vale PIN-i puhul, kohe küsitakse uuesti pin-i)
  - ux: samas aknas teistkordselt sign() vajutades kuvatakse sertifikaadi valiku dialoog brauseri akna taga (pole aktiivne).
 - Windows:
+ - bug: kui pin läheb lukku, tagastatakse "technical error", ei anta kasutajale teadet IB-3836
  - bug/ux PIN dialoog jääb ette kui PIN on lukustunud (Edasi võib piiramatult PIN-i sisestada, kuigi PIN juba blokeerunud). Ainus viis seda eest ära saada on cancel.
  - bug/ux kui sisestatud vale pin on vähem kui 5 märki siis näitab et katseid on 3 jäänud (ka pärast kaardi blokeerumist) - ei suuda korrata, counter väheneb
  - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel - teadaolevalt ei saa seda osa mõjutada, vana ticket IB-2069
