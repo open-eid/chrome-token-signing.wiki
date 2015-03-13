@@ -8,7 +8,7 @@
  - bug/ux kui sisestatud vale pin on vähem kui 5 märki siis näitab et katseid on 3 jäänud (ka pärast kaardi blokeerumist)
  - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
- - wishlist: PIN dialoogi akna ikoon ?
+ - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
 - OSX:
   - pin_blocked ei kuvata dialoogi (ux?)
   - ux: pinpadil vale pinni sisestades ei kuvata dialoogi (ja sama counter käib lõpuni)
