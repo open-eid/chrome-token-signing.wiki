@@ -25,5 +25,5 @@ Important constants:
 - Manifest hint: `HKLM\SOFTWARE\Google\Chrome\NativeMessagingHosts`
 `HKLM\SOFTWARE\Wow6432Node\Google\Chrome\NativeMessagingHosts`
 - Manifest location: `C:\Program Files (x86)\Chrome Token Signing`
-- Installation hint: `SOFTWARE\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
-`SOFTWARE\Wow6432Node\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
+- Installation hint: `HKLM\SOFTWARE\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
+`HKLM\SOFTWARE\Wow6432Node\Google\Chrome\Extensions\ckjefchnfjhjfedoccjbhjpbncimppeg`
