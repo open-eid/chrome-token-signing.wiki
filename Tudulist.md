@@ -21,5 +21,4 @@ Extension:
 - ikoonid ja pildid korda
 - peale auto-installi ei avata Windowsil vähemalt koheselt "tervitusleht" (aga tuli järgmisel brauseri käivitusel)
 
-Undefined:
-- valid serdi ja tõmbad kaardi välja. mida tagastab sign()?
+### Versioneerimine + reliisimine
