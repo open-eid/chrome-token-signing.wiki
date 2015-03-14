@@ -16,9 +16,9 @@
 
 
 
+### Versioneerimine + reliisimine
+
 Extension:
 - paigaldamise ja võimaliku eemaldamise eripärade teema dokumenteerida
 - ikoonid ja pildid korda
 - peale auto-installi ei avata Windowsil vähemalt koheselt "tervitusleht" (aga tuli järgmisel brauseri käivitusel)
-
-### Versioneerimine + reliisimine
