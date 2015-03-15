@@ -13,7 +13,7 @@
 - OSX:
   - pin_blocked ei kuvata dialoogi (ux?)
   - ux: pinpadil vale pinni sisestades ei kuvata dialoogi (ja sama counter käib lõpuni)
-
+  - tundmatu keele puhul (sw) tagastatakse "ok" kuigi peaks lihtsalt keele defaultima inglise peale.
 
 
 ### Versioneerimine + reliisimine
