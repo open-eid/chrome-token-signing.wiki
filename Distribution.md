@@ -40,9 +40,9 @@ Mix of Ubuntu-style yearly releases and [Semantic Versioning](http://semver.org/
 For user-facing components (which can not be consumed by other programs):
 - XX.YY.ZZ(.FFFFFF), where
   - XX MUST be a year number in century (like 15 for 2015)
-  - YY SHOULD be month of anticipated release (like 3 for March) but may be arbitrary increasing number. Starts from 1, is NOT zero-padded.
-  - ZZ MUST be a fixup/patch indicator. Starts from 0.
-  - FFFF MAY be an optional build number. Source releases must set this number to 1 during build (if used) but all released binaries must have a CI build sequence here. 
+  - YY SHOULD be month of anticipated release (like 3 for March) but MAY be arbitrary increasing number. Starts from 1, is NOT zero-padded.
+  - ZZ MUST be a patch indicator. Starts from 0.
+  - FFFF MAY be an optional build number. Source releases MUST set this number to 1 during build (if used) but all released binaries MUST have a CI build sequence greater than 1 here. 
 
 If the software needs to include a version in its name, only XX.YY MUST be used. If the software is a patch release (ZZ > 0), XX.YY.ZZ MAY be used.
 
