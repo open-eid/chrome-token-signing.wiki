@@ -6,7 +6,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 - The component:
   - MUST run in loop, because
     - MUST maintain certificate selection binding (only user-confirmed certificate can be used for signing)
-    - MUST check for same `origin` in all messages after first technically valid request containing `origin`
+    - MUST check for same `origin` in all messages after first technically valid `CERT` request containing `origin`
   - MUST use `origin` for checking that the [origin is secure](http://www.chromium.org/Home/chromium-security/prefer-secure-origins-for-powerful-new-features)
     - at least `https:` and `file:`
   - MUST show only the certificates in cert selection dialog that belong to the token(s) that is/are inserted and usable (private key exists)
