@@ -67,6 +67,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 - Non-critical (SHOULD/MAY) informational dialog windows SHOULD be omitted if `"quiet": true` is in the request
 - All responses MUST be sent to the application after the GUI has been closed (no informative "fire and forget" messages, single serialized interaction)
 - Incorrect PIN shall result in a repeat PIN dialog until `"ok"`, `"pin_blocked"` or `"user_cancel"` ?
+- Of the language is unknown, the component MUST default to 'en'
 
 ## Development and testing
 Assumes the presence of Git and Python (Windows note: install both with "add executable to Path" option!)
