@@ -46,5 +46,6 @@ For user-facing components (which can not be consumed by other programs):
 
 If the software needs to include a version in its name, only XX.YY MUST be used. If the software is a patch release (ZZ > 0), XX.YY.ZZ MAY be used.
 
-For components and libraries:
-- SemVer
+For system components and libraries:
+- if the component has an interface specified by some external specification (PKCS#11, MiniDriver etc) the versioning MUST follow the convention described above, and every release must specify the set of supported upstream specification.
+- if the component provides an API, semantic versioning MUST be followed.
