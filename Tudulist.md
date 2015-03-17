@@ -1,6 +1,4 @@
 - Linux:
- - loogikaviga: serdi dialoogil ei tööta ristike, esc ega cancel nupp (result: ok)
- - gui: dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
  - ux: PINpadi puhul ei kuvata dialooge (ei sisestamise juhendamiseks ega vale PIN-i puhul, kohe küsitakse uuesti pin-i)
  - ux: samas aknas teistkordselt sign() vajutades kuvatakse sertifikaadi valiku dialoog brauseri akna taga (pole aktiivne).
 - Windows:
@@ -10,10 +8,10 @@
  - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel - teadaolevalt ei saa seda osa mõjutada, vana ticket IB-2069
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
  - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
-- OSX:
-  - pin_blocked ei kuvata dialoogi (ux?)
-  - ux: pinpadil vale pinni sisestades ei kuvata dialoogi (ja sama counter käib lõpuni)
-  - tundmatu keele puhul (sw) tagastatakse "ok" kuigi peaks lihtsalt keele defaultima inglise peale.
+
+??? OSX/Linux:
+ - pin_blocked ei kuvata dialoogi (ux?)
+ - gui: dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
 
 
 Extension:
