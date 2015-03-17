@@ -8,7 +8,7 @@
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
  - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
 
-??? OSX/Linux:
+Wishlist: (PKCS#11)
  - pin_blocked ei kuvata dialoogi (ux?)
  - gui: dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
 
