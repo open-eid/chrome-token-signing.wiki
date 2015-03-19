@@ -11,8 +11,14 @@ Important constants:
 
 ### Linux
 - Executable: `/usr/bin/chrome-token-signing`
+
+Google Chrome:
 - Manifest location: `/etc/opt/chrome/native-messaging-hosts`
 - Installation hint: `/opt/google/chrome/extensions/ckjefchnfjhjfedoccjbhjpbncimppeg.json`
+
+Debian Chromium:
+- /usr/share/chromium/extensions
+- /etc/chromium/native-messaging-hosts
 
 ### OS X:
 - Executable: `/Library/Google/Chrome/NativeMessagingHosts/chrome-token-signing.app/Contents/MacOS/chrome-token-signing`
