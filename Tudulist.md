@@ -1,5 +1,3 @@
-- Linux:
- - ux: PINpadi puhul ei kuvata dialooge (ei sisestamise juhendamiseks ega vale PIN-i puhul, kohe küsitakse uuesti pin-i)
 - Windows:
  - bug: kui pin läheb lukku, tagastatakse "technical error", ei anta kasutajale teadet - ticket olemas IB-3836
  - bug/ux PIN dialoog jääb ette kui PIN on lukustunud (Edasi võib piiramatult PIN-i sisestada, kuigi PIN juba blokeerunud). Ainus viis seda eest ära saada on cancel. - ei suuda korrata autentimise kasutusloos
