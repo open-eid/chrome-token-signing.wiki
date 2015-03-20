@@ -8,7 +8,7 @@
 
 Wishlist: (PKCS#11)
  - pin_blocked ei kuvata dialoogi (ux?)
- - gui: dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
+ - gui (OSX): dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
  (OSX UI-l sellist head lahendust pole, tuleb teha veel 2 PIN dialogi või kaaluda äkki midagi sellist
 https://github.com/depth42/AutolayoutExtensions)
 
