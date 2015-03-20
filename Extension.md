@@ -1,10 +1,11 @@
 - Available for Chrome 40+
- - As specified in the [extension manifest](https://developer.chrome.com/extensions/manifest)
+  - As specified in the [extension manifest](https://developer.chrome.com/extensions/manifest)
 - Core functionality:
- - [Native messaging](https://developer.chrome.com/extensions/nativeMessaging) to [[NativeMessagingAPI]]-compatible executables
-   - Provided by the [non-persistent background page](https://developer.chrome.com/extensions/event_pages)
- - Exposing a [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js)-ish interface to websites
-   - Implemented by [content script](https://developer.chrome.com/extensions/content_scripts) that makes  support code available to websites
+  - [Native messaging](https://developer.chrome.com/extensions/nativeMessaging) to [[NativeMessagingAPI]]-compatible executables
+    - ~~Provided by the [non-persistent background page](https://developer.chrome.com/extensions/event_pages)~~
+    - Due to technical reasons uses the [long-running background page](https://developer.chrome.com/extensions/background_pages)
+  - Exposing a [hwcrypto.js](https://github.com/open-eid/js-token-signing/wiki/hwcrypto.js)-ish interface to websites
+    - Implemented by [content script](https://developer.chrome.com/extensions/content_scripts) that makes  support code available to websites
  
 In progress:
 
