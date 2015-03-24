@@ -70,15 +70,7 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 - Of the language is unknown, the component MUST default to 'en'
 
 ## Development and testing
-Assumes the presence of Git and Python (Windows note: install both with "add executable to Path" option!)
-- Windows (use "Visual Studio Command Prompt")
- - check out: `git checkout --recursive ...`
- - build: `nmake`
- - test: `nmake test`
-- Linux/OSX (use normal terminal)
- - check out: `git checkout --recursive ...`
- - build: `make`
- - test: `make test`
+See [[DeveloperTips]]
 
 # v0.2.0 TODO
 - If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
