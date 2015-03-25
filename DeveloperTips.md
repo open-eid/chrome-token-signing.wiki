@@ -25,3 +25,6 @@ You arrived here because you [loaded the extension in developer mode](https://de
   - check out: `git checkout --recursive ...`
   - build: `make`
   - test: `make test`
+
+
+## Logging
