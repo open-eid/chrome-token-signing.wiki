@@ -28,7 +28,15 @@ You arrived here because you [loaded the extension in developer mode](https://de
 
 
 ## Logging
+Native host starts logging if chrome-signing.log file exists in the user's home temporary directory.
+- Windows
+  - Create file %TEMP%\chrome-signing.log (for example C:\Users\[user]\AppData\Local\Temp\chrome-signing.log)
+- Linux
+  - Create file ~/tmp/chrome-signing.log (mkdir ~/tmp and touch ~/tmp/chrome-signing.log)
+  - tail -f ~/tmp/chrome-signing.log
 - OSX
-  - mkdir ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp
-  - touch ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
-  - tail -f ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
+  - Similar to Linux
+  - If you are debugging with XCode, then the log file location is different:
+    - mkdir ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp
+    - touch ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
+    - tail -f ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
