@@ -28,3 +28,8 @@ You arrived here because you [loaded the extension in developer mode](https://de
 
 
 ## Logging
+- OSX
+
+	mkdir ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp
+	touch ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
+	tail -f ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
