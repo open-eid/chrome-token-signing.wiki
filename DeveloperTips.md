@@ -33,6 +33,10 @@ Normally, extensions get updated every 5 hours. If you enable developer mode, yo
 
 
 ## Logging
+Debuging Chrome extension loading/updating
+- /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --vmodule=extension_updater=2 --enable-logging
+- ~/Library/Application\ Support/Google/Chrome/chrome_debug.log
+
 Native host starts logging if chrome-signing.log file exists in the user's home temporary directory.
 - Windows
   - Create file %TEMP%\chrome-signing.log (for example C:\Users\[user]\AppData\Local\Temp\chrome-signing.log)
