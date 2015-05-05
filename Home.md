@@ -23,9 +23,9 @@ This extension gives authorized websites access to your eID smart card so that y
   - CAPI (Windows) - Most foreign drivers are CAPI modules and can also use Minidriver's
 - Tested tokens:
   - Estonian, Finnish ID-cards
-  - Latvian, Lithuanian ID-cards
+  - Latvian (works with pkcs11 only), Lithuanian ID-cards (Lithuanian old pre 2012 card with works with Gemalto Classic Client 4.4.06)
   - Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
-  - Aladdin eToken (PKCS#11/CNG?)?
+  - Aladdin eToken with CAPI
 - 32bit, 64bit support
 - pinpad support
 - MUST have user consent before sending any personal information to 3rd party sites
