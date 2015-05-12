@@ -15,7 +15,7 @@ This extension gives authorized websites access to your eID smart card so that y
 ## Requirements for native components
 - GUI:
   - Linux/GTK+
-  - Windows/XXX (CryptUIDlgSelectCertificateW?)
+  - Windows/MFC
   - OSX/Cocoa
 - Backends:
   - PKCS#11 (OSX, Linux, Windows)
