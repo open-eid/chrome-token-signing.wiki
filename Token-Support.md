@@ -1,4 +1,4 @@
-This section focuses mostly on Windows as the most popular operating system. OSX and Linux support will be added later when there are more users.
+This section focuses mostly on Windows as the most popular operating system.
 
 ## General installation instructions
 
