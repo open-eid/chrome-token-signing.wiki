@@ -14,8 +14,11 @@
 - Has an extension options page to adjust the behaviour of the backend
 - HTTPS access is enforced for sensitive data
 - Logging (see [[Developer tips|DeveloperTips]]). PIN codes are never logged.
-- Technical (maintainability):
+- Technical
+  - PKCS1 padding is added by Hardware Token
+  - DigestMethod OID is added by Hardware Driver (Some cases maybe by Token)
+  - Windows CAPI drivers produce little endian signatures, they are converted to big endian "reverse"
+- Technical (maintainability)
+  - Supported by Coverity builds
   - native components are built separately from the extension
   - packaging is separate from building (signing of extension)
-- Technical (code quality)
-  - coverity
