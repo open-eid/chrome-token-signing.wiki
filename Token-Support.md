@@ -4,15 +4,20 @@ This section focuses mostly on Windows as the most popular operating system.
 
 - Install your country specific eID driver software.
 - Install Chrome Token Signing Software for giving eSignatures in Google Chrome.
-- Restart Chrome
-- Try testing at https://open-eid.github.io/hwcrypto.js/sign.html
-
-## Lithuania
-
-- Install CryptoTech Software (can be found at http://www.nsc.vrm.lt/downloads.htm)
-- Install Chrome Token Signing Software
+  - You can find the latest version at https://github.com/open-eid/chrome-token-signing/releases
 - Restart Chrome
 - Insert smart card to the reader
+- Try testing at https://open-eid.github.io/hwcrypto.js/sign.html
+
+## Estonia
+- Install Estonian ID-Card software (https://installer.id.ee). Chrome Token Signing Software is already included in the main installer.
+- Restart Chrome
+- Everything should work out of the box.
+
+## Lithuania
+- Install CryptoTech Software (http://www.nsc.vrm.lt/downloads.htm)
+- Install Chrome Token Signing Software
+- Restart Chrome
 - Try signing. Everything should work out of the box.
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
@@ -24,7 +29,6 @@ This section focuses mostly on Windows as the most popular operating system.
 - You should see the following message: "A new smart card has been detected. Certificates from the card have been registered to Windows Certificate Store"
 
 ## Latvia
-
 - Install Latvian eID middleware (https://www.eparaksts.lv/en/eid-card/downloads/eid-card-middleware)
 - Install Chrome Token Signing Software
 - Restart Chrome
@@ -38,9 +42,26 @@ This section focuses mostly on Windows as the most popular operating system.
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
 ## Finland
-
 - Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+
+## Belgium
+- Install Belgian eID Software (http://eid.belgium.be/en/)
+- Install Chrome Token Signing Software
+- Restart Chrome
+- Try signing. Everything should work
+
+## Luxembourg
+- Install LuxTrust Middleware (drivers.luxtrust.lu)
+- Install Chrome Token Signing Software
+- Restart Chrome
+- Try signing. Everything should work
+
+## Aladdin USB eToken
+- Install SafeNet Authentication Client Software
+- Install Chrome Token Signing Software
+- Restart Chrome
+- Try signing. Everything should work
