@@ -49,8 +49,3 @@ Native host starts logging if chrome-signing.log file exists in the user's home 
     - mkdir ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp
     - touch ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
     - tail -f ~/Library/Containers/ee.ria.chrome-token-signing/Data/tmp/chrome-signing.log
-
-# Technical details
-- PKCS1 padding is added by Hardware Token
-- DigestMethod OID is added by Hardware Driver (Some cases maybe by Token)
-- Windows CAPI drivers produce little endian signatures, they must be converted to big endian "reverse"
