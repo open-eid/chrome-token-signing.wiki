@@ -24,6 +24,7 @@ This section focuses mostly on Windows as the most popular operating system.
 
 ## Lithuania
 - Install CryptoTech Software (http://www.nsc.vrm.lt/downloads.htm)
+  - Lithuanian old pre 2012 card with works with Gemalto Classic Client 4.4.06
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work out of the box.
