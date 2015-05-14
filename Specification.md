@@ -1,29 +1,21 @@
-## Requirements for native components
-- GUI:
-  - Linux/GTK+
+## Specification of native components
+- GUI
+  - Linux/Qt
   - Windows/MFC
   - OSX/Cocoa
-- Backends:
+- Backends
   - PKCS#11 (OSX, Linux, Windows)
   - CNG (Windows) - Possible to use SHA224, only Minidriver's and CNG Key Storage Provider's
   - CAPI (Windows) - Most foreign drivers are CAPI modules and can also use Minidriver's
-- Tested tokens:
-  - Estonian, Finnish ID-cards
-  - Latvian (works with pkcs11 only), Lithuanian ID-cards (Lithuanian old pre 2012 card with works with Gemalto Classic Client 4.4.06)
-  - Belgian, Portuguese, Spanish ID-cards? See https://github.com/open-eid/js-token-signing/wiki#deliverable-3---sample-applications
-  - Aladdin eToken with CAPI
 - 32bit, 64bit support
 - pinpad support
-- MUST have user consent before sending any personal information to 3rd party sites
-- SHOULD be able to adjust the behaviour of the backend via options page 
-- HTTPS access enforced for sensitive data
-- logging. PIN must not be logged.
-- Support for iframes
+- No personal information is sent to 3rd party sites without user consent
+- Always shows user the certificate selection before sending a certificate to a 3rd party web site
+- Has an extension options page to adjust the behaviour of the backend
+- HTTPS access is enforced for sensitive data
+- Logging (see [[Developer tips|DeveloperTips]]). PIN codes are never logged.
 - Technical (maintainability):
-  - native component(s) buildable separately of extension
-  - packaging separate from building (signing of extension)
+  - native components are built separately from the extension
+  - packaging is separate from building (signing of extension)
 - Technical (code quality)
   - coverity
-  - compiler warnings
-  - formatting
-  - valgrind
