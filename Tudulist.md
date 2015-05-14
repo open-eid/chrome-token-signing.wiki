@@ -13,6 +13,7 @@ Wishlist: (PKCS#11)
 https://github.com/depth42/AutolayoutExtensions)
 
 - IFrames
+- Manifest file (and native messaging host) name `ee.ria.esteid.json` to be changed to `token.signing.json`
 
 
 Extension:
