@@ -1,7 +1,15 @@
 This section focuses mostly on Windows as the most popular operating system.
 
-## General installation instructions
+## Tested tokens
+- Estonian ID Card
+- Finnish ID Card
+- Latvian ID Card
+- Lithuanian ID Card
+- Belgian ID Card
+- Luxembourgian LuxTrust Smartcard
+- Aladdin eToken
 
+## General installation instructions
 - Install your country specific eID driver software.
 - Install Chrome Token Signing Software for giving eSignatures in Google Chrome.
   - You can find the latest version at https://github.com/open-eid/chrome-token-signing/releases
