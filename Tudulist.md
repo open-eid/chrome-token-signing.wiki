@@ -5,6 +5,7 @@
  - bug/ux: kui PIN juba on lukus, tuleb ikkagi PIN sisestuse aken ette. Ainus viis seda eest ära saada on cancel - teadaolevalt ei saa seda osa mõjutada, vana ticket IB-2069
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
  - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
+- with CNG/CAPI interface language selection from https://github.com/open-eid/hwcrypto.js does not affect language on those interface PIN dialogs, instead is language what is defined in crypto service provider (IB-2532)
 
 Wishlist: (PKCS#11)
  - pin_blocked ei kuvata dialoogi (ux?)
