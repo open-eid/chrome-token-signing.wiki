@@ -32,10 +32,16 @@ The extension API is very similar to the [hwcrypto.js API](https://github.com/op
 
 #### VERSION message
 - `getVersion()`
+- Returns "_extension version_/_native host version_": 
+ - Example: `"0.0.20/1.0.0.0"` where 
+  - `0.0.20` is  the extension version
+  - `1.0.0.0` is the native host version
 
 #### CERT message
 - `getCertificate(options)` with parameters
- - `options.lang` language 
+ - `options.lang` language
+- Returns a JSON object with `hex` parameter containing the certificate
+ - Example: `{"hex": "308204FD308203E5...CDF738"}`
 
 #### SIGN message
 - `sign(cert, hash, options)` with parameters:
@@ -43,3 +49,5 @@ The extension API is very similar to the [hwcrypto.js API](https://github.com/op
  - `hash.hex` Hash in HEX
  - `hash.type` Hash type
  - `options.lang` language 
+- Returns a JSON object with `hex` parameter containing the signature
+ - Example: `{"hex": "562112EB88E9513...E497313A8546"}`
