@@ -6,6 +6,7 @@
  - bug: OK 3821 PIN dialoog kargab ette aga sureb kohe samas maha (vale parameeter pakun) ja tagastab "technical_error" - ei suuda korrata
  - wishlist: PIN dialoogi akna ikoon ? - teadaolevalt ei saa muuta Windowsi dialoogi
  - with CNG/CAPI interface language selection from https://github.com/open-eid/hwcrypto.js does not affect language on those interface PIN dialogs, instead is language what is defined in crypto service provider (IB-2532)
+ - PKCS#11 language selection support in addition to English
 
 Wishlist: (PKCS#11)
  - pin_blocked ei kuvata dialoogi (ux?)
@@ -13,12 +14,12 @@ Wishlist: (PKCS#11)
  (OSX UI-l sellist head lahendust pole, tuleb teha veel 2 PIN dialogi või kaaluda äkki midagi sellist
 https://github.com/depth42/AutolayoutExtensions)
 
-- IFrames
-- Manifest file (and native messaging host) name `ee.ria.esteid.json` to be changed to `token.signing.json`
-
-
 Extension:
 - paigaldamise ja võimaliku eemaldamise eripärade teema dokumenteerida
 - ikoonid ja pildid korda
 - peale auto-installi ei avata Windowsil vähemalt koheselt "tervitusleht" (aga tuli järgmisel brauseri käivitusel)
 - sertifikaadi kontroll extensionisse + sign() invalid_argument vale serdi korral.
+
+General wishlist
+- IFrames
+- Manifest file (and native messaging host) name `ee.ria.esteid.json` to be changed to `token.signing.json`
