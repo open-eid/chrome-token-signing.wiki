@@ -23,3 +23,8 @@ Extension:
 General wishlist
 - IFrames
 - Manifest file (and native messaging host) name `ee.ria.esteid.json` to be changed to `token.signing.json`
+- The `origin` of the request MUST be made visible to the user in all GUI windows of the native host (rationale: the window is disconnected from the related browser window)
+- Non-critical (SHOULD/MAY) informational dialog windows SHOULD be omitted if `"quiet": true` is in the request
+- If there is just a single suitable certificate, a "nice" window with information should be used instead of the list.
+- Requests SHOULD include localized GUI strings 
+- Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
