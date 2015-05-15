@@ -24,3 +24,4 @@
 - Wishlist for the extension:
  - Documenting the peculiarities of adding and removing the extension
  - Documenting the extension API
+- Support for Opera browser (should be doable, because it's a Chrome fork)
