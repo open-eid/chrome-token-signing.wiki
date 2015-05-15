@@ -10,9 +10,11 @@ This extension can be used directly without hwcrypto.js framework to sign docume
 - SHA 1/224/256/384/512
 - PKCS1 padding, RSASSA-PKCS1-v1_5 algorithm described in RFC 2437
 
-## Extension
- - See [[NativeMessagingAPI]] for extension <-> host communication protocol
- - See [[Extension]] for extension development documentation
+## Details
+- See supported smart cards, usb tokens and countries on the [Token Support page](Token-Support)
+- See more detailed [specification](Specification)
+- See [[NativeMessagingAPI]] for extension <-> host communication protocol
+- See [[Extension]] for extension development documentation
 
 ## Overview 
 ![Overview](http://i.imgur.com/69rrxeN.png)
@@ -20,8 +22,3 @@ This extension can be used directly without hwcrypto.js framework to sign docume
 - web-accessible interface of the extension is specified independently of native messaging interface
 - native messaging interface is specified independently
 - GUI and token interface is platform-dependant
-
-## Details
-- See supported smart cards, usb tokens and countries on the [Token Support page](Token-Support)
-- More detailed [specification](Specification)
-- Details of the [extension](Extension)
