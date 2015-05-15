@@ -1,4 +1,4 @@
-## Specification of native components
+## Specification of the native components
 - GUI
   - Linux/Qt
   - Windows/MFC
