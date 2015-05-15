@@ -30,15 +30,19 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 ### `VERSION` message
 - Request
  - MUST have `type` == `"VERSION"` (and `origin` and `nonce`)
+ - Example: `{"type": "VERSION", "nonce": "04jscvu39bm6vfju", "src": "page.js", "origin": "https://open-eid.github.io", "tab": 6}` 
 - Response
  - Has `version` (string in x.y.z format)
+ - Example: `{"api": 1, "nonce": "04jscvu39bm6vfju", "result": "ok", "version": "1.0.0.0" }`
 
 ### `CERT` message
 - Request
  - MUST have `type` == `"CERT"` (and `origin` and `nonce`)
  - MUST have `lang`
+ - Example: `{"type": "CERT", "lang": "en", "nonce": "lt3anao0u54dyq4x", "src": "page.js", "origin": "https://open-eid.github.io", "tab":6}`
 - Response
  - Has `cert` (DER encoded certificate as hex string)
+ - Example: `{"api": 1, "cert": "308204FD308203E5...CDF738", "nonce": "lt3anao0u54dyq4x", "result": "ok"}`
 
 ## `SIGN` message
 - Request
@@ -48,9 +52,10 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
  - MUST have `lang`
  - MAY have `"forcePkcs11":true` to use PKCS#11 on Windows
  - MAY have `pkcs11ModulePath` to specify PKCS#11 module path on Windows if `"forcePkcs11":true`. May be full path or module file name. Defaults to `opensc-pkcs11.dll`.
+ - Example: `{"type": "SIGN", "cert": "308204FD308203E5...CDF738", "hash": "413140d543...dd54af2", "hashtype": "SHA-256", "lang": "en", "nonce": "hqq2npwiw4wekq78", "src": "page.js", "origin": "https://open-eid.github.io", "tab": 6, "forcePkcs11": true, "pkcs11ModulePath": "C:\\Downloads\\opensc-pkcs11.dll"}`
 - Response
  - Has `signature` (resulting signature as hex string)
-
+ - Example: `{"api": 1, "nonce": "hqq2npwiw4wekq78", "result": "ok", "signature": "562112EB88E9513...E497313A8546"}`
 
 ### Error handling
 - Every response has a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
