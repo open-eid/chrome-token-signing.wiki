@@ -26,3 +26,20 @@ In progress:
 
 ## Development
 See [[DeveloperTips]]
+
+## API
+The extension API is very similar to the [hwcrypto.js API](https://github.com/open-eid/hwcrypto.js/wiki/ModernAPI). See the details over there. See also the [Native Messaging API](NativeMessagingAPI) for more detailed description.
+
+#### VERSION message
+- `getVersion()`
+
+#### CERT message
+- `getCertificate(options)` with parameters
+ - `options.lang` language 
+
+#### SIGN message
+- `sign(cert, hash, options)` with parameters:
+ - `cert.hex` Certificate in HEX
+ - `hash.hex` Hash in HEX
+ - `hash.type` Hash type
+ - `options.lang` language 
