@@ -17,16 +17,10 @@
 - Requests SHOULD include localized GUI strings 
 - Certificate selection filtering (key usage/EKU (non-repudiation, digital signature, ...), issuer, xxx)
 - PIN dialog window icon. As far as we know it's not possible to change the Windows CAPI/CNG dialog icon.
-- Windows PKCS#11 language selection support in addition to English
-
-- Wishlist for PKCS#11
- - pin_blocked ei kuvata dialoogi (ux?)
- - gui (OSX): dialoogil võiks see vale PIN koht olemata olla ja pin sisestuse ning nuppude vahel vah olla
- (OSX UI-l sellist head lahendust pole, tuleb teha veel 2 PIN dialogi või kaaluda äkki midagi sellist
-https://github.com/depth42/AutolayoutExtensions)
-
-- Wishlist for Extension
- - paigaldamise ja võimaliku eemaldamise eripärade teema dokumenteerida
- - ikoonid ja pildid korda
- - peale auto-installi ei avata Windowsil vähemalt koheselt "tervitusleht" (aga tuli järgmisel brauseri käivitusel)
- - sertifikaadi kontroll extensionisse + sign() invalid_argument vale serdi korral.
+- Wishlist for PKCS#11:
+ - OSX/Linux: if pin_blocked then no dialog is shown
+ - OSX GUI: PIN dialog should be prettier, without the unnecessary error space above if no errors are shown, and less space between the input and buttons. (one possible solution is https://github.com/depth42/AutolayoutExtensions)
+ - Windows PKCS#11 language selection support in addition to English
+- Wishlist for the extension:
+ - Documenting the peculiarities of adding and removing the extension
+ - Add certificate check into the extension and fail with `invalid_argument` error on `sign()` call if wrong certificate is given.
