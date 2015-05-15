@@ -23,4 +23,4 @@
  - Windows PKCS#11 language selection support in addition to English
 - Wishlist for the extension:
  - Documenting the peculiarities of adding and removing the extension
- - Add certificate check into the extension and fail with `invalid_argument` error on `sign()` call if wrong certificate is given.
+ - Documenting the extension API
