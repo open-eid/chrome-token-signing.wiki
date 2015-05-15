@@ -61,6 +61,20 @@ See [RFC 2119](https://www.ietf.org/rfc/rfc2119.txt) for MUST/SHOULD/MAY etc
 - Every response has a `result` field. `"ok"` is returned with successful responses and a relevant error code string otherwise.
 - Additional informational message is included with the `"message"` field if the result is not `"ok"`
 
+### Error codes
+- `technical_error` in case of any technical error, e.g. 
+ - PKCS#11 module could not be loaded.
+ - Failed to open Cert Store
+- `invalid_argument` if the request contains invalid arguments, e.g.
+ - invalid hash value.
+ - The certificate was not previously selected by the user.
+ - Request origin has changed between requests.
+ - Invalid message length.
+- `not_allowed` if the `origin` is not secure, e.g doesn't start with `https:`.
+- `user_cancel` if the user has cancelled the operation, e.g. has pressed cancel on PIN dialog.
+- `no_certificates` if no certificates were found, e.g. smart card was not inserted into reader.
+- `pin_blocked` if maximum number of PIN entry attempts has been reached.
+
 
 ## GUI requirements/considerations
 - If there are no suitable certificates (because there is no card or reader attached), a GUI window is not opened and `"no_certificates"` status is returned.
