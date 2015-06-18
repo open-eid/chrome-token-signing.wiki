@@ -23,7 +23,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - Everything should work out of the box.
 
 ##### Limitations
-- EstEID RSA 1024 first generation cards support only SHA1 and SHA2
+- EstEID RSA 1024 first generation cards support only SHA1 and SHA224
 
 ## Lithuania
 - Install CryptoTech Software (http://www.nsc.vrm.lt/downloads.htm)
