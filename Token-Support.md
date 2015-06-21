@@ -51,11 +51,6 @@ This section focuses mostly on Windows as the most popular operating system.
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
 
-##### Limitations
-- Does not support SHA224
-- Does not support SHA384
-- Does not support SHA512
-
 ##### Enabling PKCS#11 (optional)
 You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
 - Open Chrome extensions page at chrome://extensions/
@@ -63,6 +58,11 @@ You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
 - Tick "Force Pkcs11 backend on Windows"
 - Find Latvian PKCS#11 driver file OTLvP11.dll (most likely here C:\Windows\SysWOW64\OTLvP11.dll)
 - Copy the full path of the driver file to the extension's input field "PKCS#11 module path on windows" (for example: C:\Windows\SysWOW64\OTLvP11.dll)
+
+##### Limitations
+- Does not support SHA224
+- Does not support SHA384
+- Does not support SHA512
 
 ## Finland
 - Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
