@@ -41,6 +41,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - You should see the following message: "A new smart card has been detected. Certificates from the card have been registered to Windows Certificate Store"
 
 ##### Limitations
+- Does not support SHA224
 - Lithuanian first generation cards support only SHA1
 
 ## Latvia
@@ -49,6 +50,11 @@ This section focuses mostly on Windows as the most popular operating system.
 - Restart Chrome
 - Try signing. Everything should work
     - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+
+##### Limitations
+- Does not support SHA224
+- Does not support SHA384
+- Does not support SHA512
 
 ##### Enabling PKCS#11 (optional)
 You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
