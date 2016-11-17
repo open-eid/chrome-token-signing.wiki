@@ -3,3 +3,5 @@
 - https://chrome.google.com/webstore/detail/web-pki/dcngeagmmhegagicpcmpinaoklddcgon?hl=en
   - very nice installation experience
   - native part gateways PKCS#11 and/or host certificate stores.
+- https://chrome.google.com/webstore/detail/signwise-browser-plugin/feechmgmehljblmgkjlfidbjdlbbemcg
+  - direct use of PC/SC
