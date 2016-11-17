@@ -1,0 +1,5 @@
+- https://chrome.google.com/webstore/detail/autentica%C3%A7%C3%A3ogovpt/ggbmgkoifonjhoanniganldpekigdiga
+  - gateway between a localhost service and gov.pt sites
+- https://chrome.google.com/webstore/detail/web-pki/dcngeagmmhegagicpcmpinaoklddcgon?hl=en
+  - very nice installation experience
+  - native part gateways PKCS#11 and/or host certificate stores.
