@@ -1,7 +1,7 @@
-- https://chrome.google.com/webstore/detail/autentica%C3%A7%C3%A3ogovpt/ggbmgkoifonjhoanniganldpekigdiga
+- [ggbmgkoifonjhoanniganldpekigdiga](https://chrome.google.com/webstore/detail/autentica%C3%A7%C3%A3ogovpt/ggbmgkoifonjhoanniganldpekigdiga) - 156k users
   - gateway between a localhost service and gov.pt sites
-- https://chrome.google.com/webstore/detail/web-pki/dcngeagmmhegagicpcmpinaoklddcgon?hl=en
+- [dcngeagmmhegagicpcmpinaoklddcgon](https://chrome.google.com/webstore/detail/web-pki/dcngeagmmhegagicpcmpinaoklddcgon) - 13k users
   - very nice installation experience
   - native part gateways PKCS#11 and/or host certificate stores.
-- https://chrome.google.com/webstore/detail/signwise-browser-plugin/feechmgmehljblmgkjlfidbjdlbbemcg
+- [feechmgmehljblmgkjlfidbjdlbbemcg](https://chrome.google.com/webstore/detail/signwise-browser-plugin/feechmgmehljblmgkjlfidbjdlbbemcg) - 2k users
   - direct use of PC/SC
