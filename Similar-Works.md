@@ -15,3 +15,8 @@
 - [lnplogpjijindegfgdcimondiomejhdl](https://chrome.google.com/webstore/detail/mydigipass-eid-card-reade/lnplogpjijindegfgdcimondiomejhdl) - 11k users
   - Also Belgium
   - only usable (externally connectable) on digipass.com
+- [cmcgkhihcjkdlgiackjkpcjpbgbpdmgb](https://chrome.google.com/webstore/detail/isignio-e-signing-and-e-i/cmcgkhihcjkdlgiackjkpcjpbgbpdmgb) - 6k users
+  - Fork, Lithuania
+- [dfablgdffinpaeiilgjpebchbacimpoa](https://chrome.google.com/webstore/detail/eparaksts-signing-extensi/dfablgdffinpaeiilgjpebchbacimpoa) - 33k users
+  - Fork, Latvia
+  
