@@ -1,7 +1,17 @@
 - [ggbmgkoifonjhoanniganldpekigdiga](https://chrome.google.com/webstore/detail/autentica%C3%A7%C3%A3ogovpt/ggbmgkoifonjhoanniganldpekigdiga) - 156k users
-  - gateway between a localhost service and gov.pt sites
+  - Portugal
+  - gateway between a localhost service and gov.pt sites with two messages
 - [dcngeagmmhegagicpcmpinaoklddcgon](https://chrome.google.com/webstore/detail/web-pki/dcngeagmmhegagicpcmpinaoklddcgon) - 13k users
+  - Brazil / international
   - very nice installation experience
   - native part gateways PKCS#11 and/or host certificate stores.
 - [feechmgmehljblmgkjlfidbjdlbbemcg](https://chrome.google.com/webstore/detail/signwise-browser-plugin/feechmgmehljblmgkjlfidbjdlbbemcg) - 2k users
+  - international
   - direct use of PC/SC
+  - few messages
+- [bkbdaodnaecdijpajecpncpdomgcoakc](https://chrome.google.com/webstore/detail/eid-chrome-extension/bkbdaodnaecdijpajecpncpdomgcoakc) - 107k users
+  - Belgium
+  - simple gateway between native, with one message type
+- [lnplogpjijindegfgdcimondiomejhdl](https://chrome.google.com/webstore/detail/mydigipass-eid-card-reade/lnplogpjijindegfgdcimondiomejhdl) - 11k users
+  - Also Belgium
+  - only usable (externally connectable) on digipass.com
