@@ -7,7 +7,7 @@ You arrived here because you [loaded the extension in developer mode](https://de
 
 # NB! If you enable "developer mode" extensions do not get automatically updated!
 
-Normally, extensions get updated every 5 hours. If you enable developer mode, you need to update extensions yourself by clicking "update extensions" in the configuration pane.
+Normally, [extensions get updated every 5 hours](https://cs.chromium.org/chromium/src/extensions/common/constants.cc?sq=package:chromium&type=cs&l=45). If you enable developer mode, you need to update extensions yourself by clicking "update extensions" in the configuration pane.
 
 # Building the native components
 - Assumes the presence of:
