@@ -2,12 +2,14 @@
 The installation of the native component needs to place three components:
 - Native host executable itself
 - Manifest file that specifies which extensions can talk to the executable
-- "Installation hint" that will initiate the extension installation from the web store
+- "Installation hint" that will initiate the [[extension]] installation from the web store
+
 
 Important constants:
 - Manifest file (and native messaging host) name: **`ee.ria.esteid.json`**
 - Extension ID: **`ckjefchnfjhjfedoccjbhjpbncimppeg`**
 
+More precise description is available in [Chrome documentation](https://developer.chrome.com/extensions/nativeMessaging#native-messaging-host-location)
 ### Linux
 - Executable: `/usr/bin/chrome-token-signing`
 
