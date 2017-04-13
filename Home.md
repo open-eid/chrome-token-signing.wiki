@@ -1,5 +1,6 @@
-# Signing with eID and Chrome
+# Signing with eID and Chrome / Firefox
 This Chrome extension allows you to sign documents on the web with your eID smart card.
+Firefox supports since version 50 Chrome extensions.
 
 Web site providers can use [hwcrypto.js](https://github.com/open-eid/hwcrypto.js) JavaScript framework to allow users to sign documents electronically on their web sites. It plugs in nicely with Chrome Token Signing extension so users could use their smart cards and other hardware tokens to give electronic signatures using Google Chrome. 
 
