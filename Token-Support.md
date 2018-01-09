@@ -15,7 +15,7 @@ This section focuses mostly on Windows as the most popular operating system.
   - You can find the latest version at https://github.com/open-eid/chrome-token-signing/releases
 - Restart Chrome
 - Insert smart card to the reader
-- Try testing at https://open-eid.github.io/hwcrypto.js/sign.html
+- Try testing at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ## Estonia
 - Install Estonian ID-Card software (https://installer.id.ee). Chrome Token Signing Software is already included in the main installer.
