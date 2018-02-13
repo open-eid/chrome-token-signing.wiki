@@ -72,7 +72,7 @@ You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
     - You can test at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ## Belgium
-- Install Belgian eID Software (http://eid.belgium.be/en/)
+- Install Belgian eID Software (https://eid.belgium.be/en)
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work
