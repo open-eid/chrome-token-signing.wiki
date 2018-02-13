@@ -31,7 +31,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work out of the box.
-    - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+    - You can test at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ##### If signing fails, then make sure your certificates have been loaded to the Windows Certificate Store
 - If you try signing and it fails with the error: no_certificates
@@ -49,7 +49,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work
-    - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+    - You can test at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ##### Enabling PKCS#11 (optional)
 You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
@@ -69,7 +69,7 @@ You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work
-    - You can test at https://open-eid.github.io/hwcrypto.js/sign.html
+    - You can test at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ## Belgium
 - Install Belgian eID Software (http://eid.belgium.be/en/)
