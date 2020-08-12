@@ -18,7 +18,7 @@ This section focuses mostly on Windows as the most popular operating system.
 - Try testing at https://hwcrypto.github.io/hwcrypto.js/sign.html
 
 ## Estonia
-- Install Estonian ID-Card software (https://installer.id.ee). Chrome Token Signing Software is already included in the main installer.
+- Install Estonian ID-Card software (https://www.id.ee/en/article/install-id-software/). Chrome Token Signing Software is already included in the main installer.
 - Restart Chrome
 - Everything should work out of the box.
 
