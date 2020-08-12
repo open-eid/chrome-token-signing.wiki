@@ -6,7 +6,7 @@ Web site providers can use [hwcrypto.js](https://github.com/open-eid/hwcrypto.js
 
 This extension can be used directly without hwcrypto.js framework to sign documents on Chrome, but the framework provides a well formed interface for all the browsers.
 
-Official builds are provided through [installer.id.ee](https://installer.id.ee/)
+Official builds are provided through [id.ee](https://www.id.ee/en/article/install-id-software/)
 
 ## Features
 - RSA 1024/2048
