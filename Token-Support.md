@@ -65,7 +65,7 @@ You can configure Chrome Token Signing extension to use Latvian PKCS#11 driver
 - Does not support SHA512
 
 ## Finland
-- Install Finnish eID Card Reader Software (https://eevertti.vrk.fi/Default.aspx?id=307)
+- Install Finnish eID Card Reader Software (https://dvv.fi/en/card-reader-software)
 - Install Chrome Token Signing Software
 - Restart Chrome
 - Try signing. Everything should work
